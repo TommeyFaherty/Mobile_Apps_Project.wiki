@@ -1,0 +1,5 @@
+Welcome to my project for mobile applications in software development. This application will prompt you to enter your name and give you an option of 3 different pages to access via buttons. The first page is the main page which reads in news articles and asks you to read through them. At the bottom of the page there are five questions relating to how you felt about the previous article headlines. After answering each question you will need to click next and it will bring you back to the home page with the status it determined based on your answers.
+
+The next page is a settings page. This page will allow you to control two options. You can enable/disable insomnia mode which prevents your screen from locking on your phone and you can adjust the brightness on the phone.
+
+The final page is an information page. It shows you all the information it has gathered about you. They remain blank until the user inputs the details by clicking the edit detail button at the top of the page. These are all optional details that the user does not need to put in but can if they wish to do so.
